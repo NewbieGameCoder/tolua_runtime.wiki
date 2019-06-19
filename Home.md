@@ -5,15 +5,15 @@
 * 3、windows命令行cd到解压过后的msys2目录下，比如“cd G:\msys64”后，命令行键入mingw32_shell、mingw64_shell分别启动mingw32、64位的编译环境<br>
 * 3、注意mingw32位的环境只能编译32位的库，mingw64位的环境只能编译64位的库，不能交叉编译<br>
 ## 编译windows库
-* 1、将build_win32.sh拖拽到上面启动的mingw32编译控制台上，回车<br>
+* 1、鼠标将build_win32.sh拖拽到上面启动的mingw32编译控制台上，回车<br>
 * 2、mingw32编译控制台中，选择编译luajit版本库还是编译lua5.3版本库，等待编译完成，即可在“H:\tolua_runtime”目录下“Plugins”、“Plugins53”目录下看的刚刚编完的32位windows用的runtime库<br>
-* 将build_win64.sh拖拽到上面启动的mingw64编译控制台上，回车<br>
+* 鼠标将build_win64.sh拖拽到上面启动的mingw64编译控制台上，回车<br>
 * 4、mingw64编译控制台中，选择编译luajit版本库还是编译lua5.3版本库，等待编译完成，即可在“H:\tolua_runtime”目录下“Plugins”、“Plugins53”两个文件夹下看的刚刚编完的64位windows用的runtime库<br>
 ## 编译android库
 * 1、windows系统下，下载[NDK](https://dl.google.com/android/repository/android-ndk-r10e-windows-x86_64.zip)，解压后配置好环境变量，并假设路径为D:/android-ndk-r10e（注意可以放到任意地方，如果不是D盘这个路径，请更改*.sh bash命令脚本中所有包含“android-ndk-r10e”字段对应的路径）<br>
-* 2、将build_arm.sh拖拽到上面启动的mingw32编译控制台上，回车（注意编译完成，将build_x86.sh拖入到同一个环境进行编译，就不过多阐述了）<br>
+* 2、鼠标将build_arm.sh拖拽到上面启动的mingw32编译控制台上，回车（注意编译完成，将build_x86.sh拖入到同一个环境进行编译，就不过多阐述了）<br>
 * 3、mingw32编译控制台中，选择编译luajit版本库还是编译lua5.3版本库，等待编译完成，即可在“H:\tolua_runtime”目录下“Plugins”、“Plugins53”目录下看的刚刚编完的32位android用的armv7和x86版本（前提是拖拽了build_x86.sh并编译）的runtime库<br>
-* 4、将build_arm64.sh拖拽到上面启动的mingw64编译控制台上，回车<br>
+* 4、鼠标将build_arm64.sh拖拽到上面启动的mingw64编译控制台上，回车<br>
 * 5、mingw64编译控制台中，选择编译luajit版本库还是编译lua5.3版本库，等待编译完成，即可在“H:\tolua_runtime”目录下“Plugins”、“Plugins53”目录下看的刚刚编完的64位android用的arm64版本的runtime库<br>
 ## 编译mac库
 * 1、将tolua runtime库工程文件夹整个拷进mac电脑<br>
