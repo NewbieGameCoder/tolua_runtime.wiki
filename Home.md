@@ -39,7 +39,8 @@
 * linux系统可以先执行命令sudo apt-get install build-essential、sudo apt-get install libreadline-dev来确保安装了依赖的库
 * 几个bat脚本文件也有android NDK的安装路径，加入NDK的安装路径有变（不是D:/android-ndk-r10e），则需要自行更新
 
-[网友的编译经验分享](https://www.jianshu.com/p/5a35602adef8)<br>
+[网友的编译经验1分享](https://www.jianshu.com/p/5a35602adef8)<br>
+[网友的编译经验2分享](https://zhuanlan.zhihu.com/p/81935911)<br>
 [网友集成第三方插件经验1分享](https://www.jianshu.com/p/5a35602adef8)<br>
 [网友集成第三方插件经验2分享](https://blog.csdn.net/kudoran/article/details/72650594)<br>
 [网友集成第三方插件经验3分享](https://my.oschina.net/chaloongjir/blog/755954)<br>
