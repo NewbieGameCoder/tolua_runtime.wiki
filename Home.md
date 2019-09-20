@@ -10,7 +10,7 @@
 * 鼠标将build_win64.sh拖拽到上面启动的mingw64编译控制台上，回车<br>
 * mingw64编译控制台中，选择编译luajit版本库还是编译lua5.3版本库，等待编译完成，即可在“H:\tolua_runtime”目录下“Plugins”、“Plugins53”两个文件夹下看的刚刚编完的64位windows用的runtime库<br>
 ## 编译android库
-* windows系统下，下载[NDK](https://dl.google.com/android/repository/android-ndk-r10e-windows-x86_64.zip)，解压后配置好环境变量，并假设路径为D:/android-ndk-r10e（注意可以放到任意地方，如果不是D盘这个路径，请更改*.sh bash命令脚本中所有包含“android-ndk-r10e”字段对应的路径）<br>
+* windows系统下，下载[NDK](https://dl.google.com/android/repository/android-ndk-r16b-windows-x86_64.zip)，解压后配置好环境变量，并假设路径为D:/android-ndk-r16b（注意可以放到任意地方，如果不是D盘这个路径，请更改*.sh bash命令脚本中所有包含“android-ndk-r16b”字段对应的路径）<br>
 * 鼠标将build_arm.sh拖拽到上面启动的mingw32编译控制台上，回车（注意编译完成，将build_x86.sh拖入到同一个环境进行编译，就不过多阐述了）<br>
 * mingw32编译控制台中，选择编译luajit版本库还是编译lua5.3版本库，等待编译完成，即可在“H:\tolua_runtime”目录下“Plugins”、“Plugins53”目录下看的刚刚编完的32位android用的armv7和x86版本（前提是拖拽了build_x86.sh并编译）的runtime库<br>
 * 鼠标将build_arm64.sh拖拽到上面启动的mingw64编译控制台上，回车<br>
@@ -37,7 +37,6 @@
 ## 补充
 * “Plugins”目录是装的集成了luajit或lua5.1.5的runtime库，“Plugins53”目录是装的集成了lua5.3的runtime库
 * linux系统可以先执行命令sudo apt-get install build-essential、sudo apt-get install libreadline-dev来确保安装了依赖的库
-* 几个bat脚本文件也有android NDK的安装路径，加入NDK的安装路径有变（不是D:/android-ndk-r10e），则需要自行更新
 
 [网友的编译经验1分享](https://www.jianshu.com/p/5a35602adef8)<br>
 [网友的编译经验2分享](https://zhuanlan.zhihu.com/p/81935911)<br>
